@@ -23,10 +23,11 @@ fn main() -> ! {
     ];
 
     loop {
-        // Show light_it_all for 1000ms
+        // Show light_it_all for 1000ms. Note that a copy, not reference, of the board matrix is passed to display.show()
         display.show(&mut timer, light_it_all, 1000);
         // clear the display again
         display.clear();
+        // Wait another 1000ms before looping back
         timer.delay_ms(1000_u32);
     }
 }

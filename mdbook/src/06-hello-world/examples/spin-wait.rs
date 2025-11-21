@@ -9,7 +9,8 @@ use panic_halt as _;
 
 fn wait() {
     for _ in 0..4_000_000 {
-        nop();
+        // Just does nothing but prevents compiler from just taking this fxn out for optimizations
+        // nop();
     }
 }
 
